@@ -5,7 +5,6 @@ import {
   LayoutDashboard,
   Tags,
   Target,
-  Wallet,
 } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext.jsx';
@@ -38,11 +37,9 @@ export default function Sidebar({ accounts = [], alertCount = 0, onNavigate }) {
   return (
     <aside className="flex h-full w-64 flex-col bg-slate-900 text-slate-300">
       <div className="flex items-center gap-2.5 px-5 py-5">
-        <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500 text-white shadow-lg shadow-indigo-500/30">
-          <Wallet className="h-5 w-5" aria-hidden="true" />
-        </span>
+        <img src="/favicon.svg" alt="" className="h-9 w-9 shrink-0" />
         <div>
-          <p className="text-sm font-semibold text-white">Pesa Wallet</p>
+          <p className="text-sm font-semibold text-white">WalletPro</p>
           <p className="text-[11px] text-slate-400">Personal finance tracker</p>
         </div>
       </div>

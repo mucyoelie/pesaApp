@@ -58,11 +58,9 @@ export default function AuthPage({ mode = 'login' }) {
         <div className="pointer-events-none absolute -bottom-32 -left-16 h-80 w-80 rounded-full bg-emerald-500/10 blur-3xl" aria-hidden="true" />
 
         <div className="relative flex items-center gap-2.5">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500 text-white shadow-lg shadow-indigo-500/30">
-            <Wallet className="h-5 w-5" aria-hidden="true" />
-          </span>
+          <img src="/favicon.svg" alt="" className="h-10 w-10 shrink-0" />
           <div>
-            <p className="text-sm font-semibold text-white">Pesa Wallet</p>
+            <p className="text-sm font-semibold text-white">WalletPro</p>
             <p className="text-[11px] text-slate-400">Personal finance tracker</p>
           </div>
         </div>
@@ -96,11 +94,9 @@ export default function AuthPage({ mode = 'login' }) {
       <main className="flex items-center justify-center px-4 py-12 sm:px-8">
         <div className="w-full max-w-sm">
           <div className="mb-8 flex items-center gap-2.5 lg:hidden">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500 text-white shadow-lg shadow-indigo-500/30">
-              <Wallet className="h-5 w-5" aria-hidden="true" />
-            </span>
+            <img src="/favicon.svg" alt="" className="h-10 w-10 shrink-0" />
             <div>
-              <p className="text-sm font-semibold text-slate-900">Pesa Wallet</p>
+              <p className="text-sm font-semibold text-slate-900">WalletPro</p>
               <p className="text-[11px] text-slate-500">Personal finance tracker</p>
             </div>
           </div>
@@ -204,7 +200,7 @@ export default function AuthPage({ mode = 'login' }) {
               </>
             ) : (
               <>
-                New to Pesa Wallet?{' '}
+                New to WalletPro?{' '}
                 <Link to="/register" className="font-semibold text-indigo-600 hover:text-indigo-500">
                   Create an account
                 </Link>

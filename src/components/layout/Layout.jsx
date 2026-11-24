@@ -55,7 +55,7 @@ export default function Layout({ children }) {
 
       <div className="lg:pl-64">
         <Topbar
-          title={current?.label ?? 'Pesa Wallet'}
+          title={current?.label ?? 'WalletPro'}
           subtitle={`${periodLabel(currentPeriod())} · all accounts`}
           alerts={budgetAlerts}
           onOpenMenu={() => setMenuOpen(true)}
