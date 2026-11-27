@@ -13,6 +13,7 @@ import Dashboard from './pages/Dashboard.jsx';
 import NotFound from './pages/NotFound.jsx';
 import Reports from './pages/Reports.jsx';
 import Transactions from './pages/Transactions.jsx';
+import Transfers from './pages/Transfers.jsx';
 
 function FullScreenLoader() {
   return (
@@ -85,6 +86,7 @@ export default function App() {
           <Route element={<ProtectedLayout />}>
             <Route path="/" element={<Dashboard />} />
             <Route path="/transactions" element={<Transactions />} />
+            <Route path="/transfers" element={<Transfers />} />
             <Route path="/accounts" element={<Accounts />} />
             <Route path="/categories" element={<Categories />} />
             <Route path="/budgets" element={<Budgets />} />

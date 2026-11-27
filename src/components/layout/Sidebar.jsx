@@ -1,5 +1,6 @@
 import {
   ArrowLeftRight,
+  ArrowRightLeft,
   FileBarChart,
   Landmark,
   LayoutDashboard,
@@ -14,6 +15,7 @@ import { formatMoney } from '../../lib/format.js';
 export const NAV_ITEMS = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
   { to: '/transactions', label: 'Transactions', icon: ArrowLeftRight },
+  { to: '/transfers', label: 'Transfer', icon: ArrowRightLeft },
   { to: '/accounts', label: 'Accounts', icon: Landmark },
   { to: '/categories', label: 'Categories', icon: Tags },
   { to: '/budgets', label: 'Budgets', icon: Target },

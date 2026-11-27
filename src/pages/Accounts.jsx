@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Landmark, Pencil, Plus, Trash2, TrendingDown, TrendingUp, Wallet } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { ArrowRightLeft, Landmark, Pencil, Plus, Trash2, TrendingDown, TrendingUp, Wallet } from 'lucide-react';
 import AccountForm from '../components/accounts/AccountForm.jsx';
 import AccountIcon from '../components/accounts/AccountIcon.jsx';
 import Badge from '../components/ui/Badge.jsx';
@@ -18,6 +19,7 @@ import { formatMoney } from '../lib/format.js';
 export default function Accounts() {
   const { accounts, refresh } = useWallet();
   const { push } = useToast();
+  const navigate = useNavigate();
 
   const [formOpen, setFormOpen] = useState(false);
   const [editing, setEditing] = useState(null);
@@ -60,9 +62,14 @@ export default function Accounts() {
         title="Accounts"
         description="Bank accounts, mobile money wallets and cash in one place"
         actions={
-          <Button icon={Plus} onClick={openCreate}>
-            Add account
-          </Button>
+          <>
+            <Button variant="secondary" icon={ArrowRightLeft} onClick={() => navigate('/transfers')}>
+              Transfer
+            </Button>
+            <Button icon={Plus} onClick={openCreate}>
+              Add account
+            </Button>
+          </>
         }
       />
 

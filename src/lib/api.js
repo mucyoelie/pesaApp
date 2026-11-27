@@ -101,6 +101,11 @@ export const api = {
     remove: (id) => request(`/transactions/${id}`, { method: 'DELETE' }),
   },
 
+  transfers: {
+    list: () => request('/transfers'),
+    create: (body) => request('/transfers', { method: 'POST', body }),
+  },
+
   budgets: {
     get: (period) => request(`/budgets${queryString({ period })}`),
     save: (body) => request('/budgets', { method: 'POST', body }),
